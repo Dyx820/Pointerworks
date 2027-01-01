@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "treatments": {
+    "bodyFill": "body",
+    "edgeFill": "edge",
+    "surface": "bodyWithEdgeStroke",
+    "outlineLine": "edgeOutlineWithBodyCore",
+    "edgeLine": "edgeStroke",
+    "spinner": "edgeSpinner"
+  },
+  "components": {
+    "pointer": ["edgeFill", "bodyFill"],
+    "doubleArrowVertical": ["outlineLine", "surface", "surface"],
+    "doubleArrowHorizontal": [null],
+    "doubleArrowDownRight": [null],
+    "doubleArrowDownLeft": [null]
+  },
+  "roles": {
+    "Arrow": [null],
+    "Help": [null, "surface", "edgeLine", "edgeFill"],
+    "AppStarting": [null, "spinner"],
+    "Wait": ["spinner"],
+    "Crosshair": ["outlineLine", "outlineLine", "edgeFill", "bodyFill"],
+    "IBeam": ["outlineLine", "outlineLine", "outlineLine"],
+    "NWPen": ["surface", "outlineLine"],
+    "No": ["edgeFill", "bodyFill", "outlineLine"],
+    "SizeNS": [null],
+    "SizeWE": [null],
+    "SizeNWSE": [null],
+    "SizeNESW": [null],
+    "SizeAll": ["outlineLine", "outlineLine", "outlineLine", "outlineLine", "surface", "surface", "surface", "surface"],
+    "UpArrow": ["outlineLine", "surface"],
+    "Hand": ["surface"],
+    "Pin": ["surface", "surface", "edgeFill"],
+    "Person": ["surface", "surface"]
+  }
+}

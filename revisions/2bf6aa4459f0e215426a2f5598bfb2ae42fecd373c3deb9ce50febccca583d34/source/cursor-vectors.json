@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "canvas": 32,
+  "sizes": [32, 48, 64, 96],
+  "animation": {
+    "clickDrag": {"frameCount":16,"scaleStart":0.86,"scaleEnd":1.02},
+    "systemAnimation": {"frameCount":12,"rate":5}
+  },
+  "components": {
+    "pointer": [
+      {
+        "kind": "path",
+        "commands": [["M",4.5,3],["C",5.5,2.7,6.5,2.8,7.5,3.2],["L",18.6,6.8],["C",20.2,7.3,21,8.5,21,10.2],["L",21,10.8],["C",21,12,20.2,12.5,19,13],["L",14.6,14.4],["L",13.1,19.2],["C",12.7,20.4,11.7,21,10.4,21],["L",9.8,21],["C",8.5,21,7.9,20.3,7.5,19.1],["L",5.7,14.2],["L",3.3,7.5],["C",2.7,5.7,3.2,4.1,4.5,3],["Z"]]
+      },
+      {
+        "kind": "path",
+        "commands": [["M",4.5,5],["C",5.2,4.6,6.1,4.3,7,4.5],["L",18,8.5],["C",19.4,9,19.7,10,19.5,11],["L",13,13],["L",11.5,18.8],["C",11.2,19.8,10.2,20.2,9.5,19.5],["L",4.5,5],["Z"]]
+      }
+    ],
+    "doubleArrowVertical": [
+      {"kind":"line","points":[[16,5],[16,27]],"width":2.6,"lineCap":"round"},
+      {"kind":"polygon","points":[[16,3],[12,9],[20,9]],"cornerRadius":0.6,"strokeWidth":1.6},
+      {"kind":"polygon","points":[[16,29],[12,23],[20,23]],"cornerRadius":0.6,"strokeWidth":1.6}
+    ],
+    "doubleArrowHorizontal": [{"use":"doubleArrowVertical","rotation":90}],
+    "doubleArrowDownRight": [{"use":"doubleArrowVertical","rotation":45}],
+    "doubleArrowDownLeft": [{"use":"doubleArrowVertical","rotation":135}]
+  },
+  "roles": [
+    {"name":"Arrow","file":"Arrow.cur","ocr":32512,"format":"cur","hotspot":[4.5,3],"scaleOrigin":[4.5,3],"rotation":0,"motion":"clickDrag","layers":[{"use":"pointer"}]},
+    {"name":"Help","file":"Help.cur","ocr":32651,"format":"cur","hotspot":[4.5,3],"scaleOrigin":[4.5,3],"rotation":0,"motion":"clickDrag","layers":[{"use":"pointer"},{"kind":"ellipse","bounds":[18,17,29,28],"strokeWidth":2},{"kind":"path","commands":[["M",22,20],["C",23,17,27,18,27,21],["C",27,22,24.8,23,24.8,24]],"width":1.5,"lineCap":"round"},{"kind":"ellipse","bounds":[24.2,25.1,25.7,26.6]}]},
+    {"name":"AppStarting","file":"AppStarting.ani","ocr":32650,"format":"ani","hotspot":[4.5,3],"scaleOrigin":[4.5,3],"rotation":0,"motion":"systemAnimation","layers":[{"use":"pointer"},{"kind":"spinner","center":[23,23],"innerRadius":2.6,"outerRadius":5,"count":12,"width":2,"alphaStart":35,"alphaEnd":255}]},
+    {"name":"Wait","file":"Wait.ani","ocr":32514,"format":"ani","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"systemAnimation","layers":[{"kind":"spinner","center":[16,16],"innerRadius":4.2,"outerRadius":8,"count":12,"width":2,"alphaStart":35,"alphaEnd":255}]},
+    {"name":"Crosshair","file":"Crosshair.cur","ocr":32515,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"kind":"line","points":[[16,4],[16,28]],"width":2,"lineCap":"round"},{"kind":"line","points":[[4,16],[28,16]],"width":2,"lineCap":"round"},{"kind":"ellipse","bounds":[13.5,13.5,18.5,18.5]},{"kind":"ellipse","bounds":[15,15,17,17]}]},
+    {"name":"IBeam","file":"IBeam.cur","ocr":32513,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"kind":"line","points":[[16,5],[16,27]],"width":2.8},{"kind":"line","points":[[11,5],[21,5]],"width":2.3},{"kind":"line","points":[[11,27],[21,27]],"width":2.3}]},
+    {"name":"NWPen","file":"NWPen.cur","ocr":0,"format":"cur","hotspot":[7,24],"scaleOrigin":[16,16],"rotation":0,"motion":"static","layers":[{"kind":"polygon","points":[[6,24],[9,17],[22,4],[28,10],[15,23]],"cornerRadius":0.8,"strokeWidth":2},{"kind":"line","points":[[20,6],[26,12]],"width":1.6}]},
+    {"name":"No","file":"No.cur","ocr":32648,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"kind":"ellipse","bounds":[5,5,27,27]},{"kind":"ellipse","bounds":[7.2,7.2,24.8,24.8]},{"kind":"line","points":[[8,8],[24,24]],"width":3.1}]},
+    {"name":"SizeNS","file":"SizeNS.cur","ocr":32645,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"use":"doubleArrowVertical"}]},
+    {"name":"SizeWE","file":"SizeWE.cur","ocr":32644,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"use":"doubleArrowHorizontal"}]},
+    {"name":"SizeNWSE","file":"SizeNWSE.cur","ocr":32642,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"use":"doubleArrowDownRight"}]},
+    {"name":"SizeNESW","file":"SizeNESW.cur","ocr":32643,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"use":"doubleArrowDownLeft"}]},
+    {"name":"SizeAll","file":"SizeAll.cur","ocr":32646,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"kind":"line","points":[[16,16],[16,4]],"width":2.6},{"kind":"line","points":[[16,16],[28,16]],"width":2.6},{"kind":"line","points":[[16,16],[16,28]],"width":2.6},{"kind":"line","points":[[16,16],[4,16]],"width":2.6},{"kind":"polygon","points":[[16,2],[12,8],[20,8]],"cornerRadius":0.6,"strokeWidth":1.6},{"kind":"polygon","points":[[30,16],[24,12],[24,20]],"cornerRadius":0.6,"strokeWidth":1.6},{"kind":"polygon","points":[[16,30],[12,24],[20,24]],"cornerRadius":0.6,"strokeWidth":1.6},{"kind":"polygon","points":[[2,16],[8,12],[8,20]],"cornerRadius":0.6,"strokeWidth":1.6}]},
+    {"name":"UpArrow","file":"UpArrow.cur","ocr":32516,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"kind":"line","points":[[16,9],[16,27]],"width":2.6},{"kind":"polygon","points":[[16,3],[12,9],[20,9]],"cornerRadius":0.6,"strokeWidth":1.6}]},
+    {"name":"Hand","file":"Hand.cur","ocr":32649,"format":"cur","hotspot":[10,7],"scaleOrigin":[16,16],"rotation":0,"motion":"clickDrag","layers":[{"kind":"polygon","points":[[7,15],[10,15],[10,7],[13,7],[13,13],[15,13],[15,5],[18,5],[18,13],[20,13],[20,8],[23,8],[23,15],[25,15],[25,11],[28,11],[28,21],[24,27],[13,27],[7,20]],"cornerRadius":1,"strokeWidth":2}]},
+    {"name":"Pin","file":"Pin.cur","ocr":0,"format":"cur","hotspot":[16,28],"scaleOrigin":[16,16],"rotation":0,"motion":"static","layers":[{"kind":"ellipse","bounds":[8,4,24,20],"strokeWidth":2},{"kind":"polygon","points":[[11,16],[21,16],[16,29]],"cornerRadius":0.6,"strokeWidth":1.8},{"kind":"ellipse","bounds":[13,9,19,15]}]},
+    {"name":"Person","file":"Person.cur","ocr":0,"format":"cur","hotspot":[16,16],"scaleOrigin":[16,16],"rotation":0,"motion":"static","layers":[{"kind":"ellipse","bounds":[11,4,21,14],"strokeWidth":2},{"kind":"path","commands":[["M",7,28],["L",8,20],["L",12,16],["L",20,16],["L",24,20],["L",25,28],["Z"]],"strokeWidth":2,"cornerRadius":0.8}]}
+  ]
+}
